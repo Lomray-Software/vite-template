@@ -5,7 +5,7 @@ on:
     branches: [ prod ]
 
 env:
-  NODE_VERSION: 22.23.2
+  NODE_VERSION: 26.13.1
 
 jobs:
   prepare:
