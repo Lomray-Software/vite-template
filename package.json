@@ -25,7 +25,7 @@
   },
   "dependencies": {
     "@lomray/react-head-manager": "^2.2.5",
-    "@lomray/vite-ssr-boost": "^8.6.1",
+    "@lomray/vite-ssr-boost": "^8.8.2",
     "isbot": "^5.2.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
