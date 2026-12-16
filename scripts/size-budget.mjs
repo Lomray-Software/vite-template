@@ -2,7 +2,8 @@ import { appendFile, readFile, readdir } from 'node:fs/promises';
 import { gzipSync } from 'node:zlib';
 
 // After an intentional size change, rebuild and set ceil(total gzip bytes * 1.05 / 1024).
-const SIZE_BUDGET_GZIP_KB = 126;
+// 133: measured 129468 bytes after i18next 27.2.12 and react-router 8.5.4.
+const SIZE_BUDGET_GZIP_KB = 133;
 
 const assets = new URL('../build/client/assets/', import.meta.url);
 const files = (await readdir(assets)).filter((file) => file.endsWith('.js')).sort();
