@@ -35,7 +35,7 @@
     "@lomray/eslint-config-react": "^7.0.0",
     "@lomray/prettier-config": "^3.0.0",
     "@lomray/stylelint-config": "^4.0.0",
-    "@semantic-release/exec": "^7.1.0",
+    "@semantic-release/exec": "^8.0.0",
     "@types/node": "^22.20.8",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
