@@ -46,7 +46,7 @@
     "@lomray/eslint-config-react": "^7.0.0",
     "@lomray/prettier-config": "^3.0.0",
     "@lomray/stylelint-config": "^4.0.0",
-    "@semantic-release/exec": "^7.1.0",
+    "@semantic-release/exec": "^8.0.0",
     "@types/cookie-parser": "^1.4.10",
     "@types/js-cookie": "^3.0.6",
     "@types/node": "^22.20.8",
