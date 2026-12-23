@@ -39,7 +39,7 @@
     "@lomray/prettier-config": "^3.0.0",
     "@lomray/stylelint-config": "^4.0.0",
     "@playwright/test": "^1.66.1",
-    "@semantic-release/exec": "^7.1.0",
+    "@semantic-release/exec": "^8.0.0",
     "@types/node": "^22.20.8",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
