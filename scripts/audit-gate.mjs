@@ -17,7 +17,7 @@ const bundled = (name, ids, reason) => ids.map((id) => ({ id, name, path: npmBun
 export const allowed = [
   ...bundled(
     'glob',
-    ['GHSA-3g3m-2fjr-6pw4', 'GHSA-qxr8-q827-836c', 'GHSA-c6wh-w8c3-cv3g'],
+    ['GHSA-3g3m-2fjr-6pw4', 'GHSA-qxr8-q827-836c'],
     'glob 13 bundled in npm 11/12, release tooling only',
   ),
   ...bundled(
@@ -51,8 +51,29 @@ export const allowed = [
       'GHSA-9239-v992-p74f',
       'GHSA-5qxq-cgm8-6j7r',
       'GHSA-343g-5v7x-x325',
+      'GHSA-hjrx-998g-jwmr',
+      'GHSA-9pfw-68pj-348w',
+      'GHSA-2h56-6pjq-xv8m',
+      'GHSA-5vw7-xqq4-x9hg',
+      'GHSA-5mp5-f8vr-fwgg',
+      'GHSA-qm2x-gh7j-rqqf',
+      'GHSA-8282-h5g3-523j',
+      'GHSA-844h-fxvq-x544',
+      'GHSA-p4w4-63wp-74wq',
+      'GHSA-fv35-hr65-fh5c',
+      'GHSA-q375-c72j-q2hj',
     ],
     'tar 7 bundled in npm 11/12, no npm release on tar 8 yet, release tooling only',
+  ),
+  ...bundled(
+    'postcss-selector-parser',
+    ['GHSA-67xj-gfww-g738'],
+    'postcss-selector-parser 7.1.6 bundled in npm 12, release tooling only',
+  ),
+  ...bundled(
+    'promzard',
+    ['GHSA-fc4x-77cm-c82f'],
+    'promzard 4 bundled in npm 12 for "npm init", no patched version yet, release tooling only',
   ),
 ];
 
